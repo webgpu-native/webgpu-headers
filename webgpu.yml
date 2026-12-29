@@ -1552,7 +1552,7 @@ enums:
       - name: swizzle_assignment
         doc: |
           TODO
-      - name: fragment_depth
+      - name: conservative_depth
         doc: |
           TODO
 bitflags:
